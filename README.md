@@ -21,6 +21,12 @@ Output:
 - `data/digest.txt` - only the **new IT/software** tenders, ready to copy into
   an email or Telegram message
 
+The digest is **link-first by design**. Each entry is: the tender title, our
+own short relevance note (which IT keywords matched), the official portal
+link, and the closing date. We never copy or republish tender descriptions,
+portal HTML, or tender documents - bidders always read and bid on the
+official portal.
+
 ## Important: where it can run
 
 NIC portals (eprocure.gov.in) block many foreign cloud IPs. Run it from your
