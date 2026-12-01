@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Offline tests for TenderScout. Run: python3 test_scraper.py
-Uses a saved copy of a real CPPP page (tests/fixtures/cppp-page.html) plus a
-synthetic IT row, so no internet is needed."""
+Uses a synthetic CPPP-style fixture (tests/fixtures/cppp-page.html - same
+markup shape, all data invented) plus a synthetic IT row. No internet needed.
+Portal pages are never saved into this repo."""
 
 import base64
 import sys
@@ -39,7 +40,7 @@ def check(name, cond):
 
 check.failed = 0
 
-# 1. Real CPPP page fixture parses
+# 1. Synthetic CPPP-style fixture parses
 rows, skipped = scraper.parse_page(FIXTURE.read_text(encoding="utf-8", errors="replace"), "cppp")
 check("fixture yields tender rows", len(rows) >= 5)
 check("every row has id, title, org, dates",
